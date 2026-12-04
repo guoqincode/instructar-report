@@ -17,7 +17,7 @@ html,body{margin:0;height:100%;background:#fafafa;color:#24262b;font:15px/1.7 -a
 <iframe id="report-view" title="InstructAR 研究周报" allow="fullscreen" hidden></iframe><div id="asset-error" hidden></div>
 <script>'use strict';
 (async()=>{
- const DESC={"url":"sealed/44baa2d5a75086410eae215390c24e9d1b61eb83c5b6bd82537eb86d3f718de5.bin","encryptedSha256":"44baa2d5a75086410eae215390c24e9d1b61eb83c5b6bd82537eb86d3f718de5","encryptedBytes":18314,"plainSha256":"65af3da4cb52b037eecf03a2bbe0839ff3dc08c1fe3a060d1edc7cce31c7fa91","plainBytes":72575,"encoding":"gzip","mime":"application/json;charset=utf-8"},base=new URL('./',location.href),STORE='lr-instructar-key';
+ const DESC={"url":"sealed/a75d8af5cd22fb8b5a580d1b05e0b5b1ff508a086a74a9ae7ac5cd9dac501c55.bin","encryptedSha256":"a75d8af5cd22fb8b5a580d1b05e0b5b1ff508a086a74a9ae7ac5cd9dac501c55","encryptedBytes":26438,"plainSha256":"a289bf61132565ae0b7d0ad4aae00ae6c7ac3865fa3f7db50a233811ee37476c","plainBytes":104572,"encoding":"gzip","mime":"application/json;charset=utf-8"},base=new URL('./',location.href),STORE='lr-instructar-key';
  const status=document.getElementById('status'),progress=document.getElementById('progress');
  const mark=(text,value)=>{status.textContent=text;if(Number.isFinite(value)){progress.max=1;progress.value=value;}else progress.removeAttribute('value');};
  const from64=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));
@@ -83,7 +83,7 @@ html,body{margin:0;height:100%;background:#fafafa;color:#24262b;font:15px/1.7 -a
   // The worker keeps the verified document in memory; navigation does not decrypt it again.
   await check.arrayBuffer();
   const frame=document.getElementById('report-view');
-  frame.onload=()=>{document.getElementById('loading').hidden=true;frame.hidden=false;document.title='InstructAR · 12.02 DOWM 进展周报';window.__reportStartupMilliseconds=performance.now()-started;};
+  frame.onload=()=>{document.getElementById('loading').hidden=true;frame.hidden=false;document.title='InstructAR · 12.02→12.04 DOWM × SwitchGRPO v2 全链路周报';window.__reportStartupMilliseconds=performance.now()-started;};
   frame.src=pageURL('report.html');
  }catch(error){
   document.getElementById('heading').textContent='暂时无法打开';

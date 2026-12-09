@@ -17,7 +17,7 @@ html,body{margin:0;height:100%;background:#fafafa;color:#24262b;font:15px/1.7 -a
 <iframe id="report-view" title="InstructAR 研究周报" allow="fullscreen" hidden></iframe><div id="asset-error" hidden></div>
 <script>'use strict';
 (async()=>{
- const DESC={"url":"sealed/445fa4743e4eff78798e7ded6859a2c7b7dfd12322e090c96b9e96f42b549bab.bin","encryptedSha256":"445fa4743e4eff78798e7ded6859a2c7b7dfd12322e090c96b9e96f42b549bab","encryptedBytes":254643,"plainSha256":"2b3212ef84aaab823a75db2349d241f9631f4186a21014a8105294e710055cc1","plainBytes":1055062,"encoding":"gzip","mime":"application/json;charset=utf-8"},base=new URL('./',location.href),STORE='lr-instructar-key';
+ const DESC={"url":"sealed/f9b70c5dfbe0c0a5e4f3b56fa91fe89ac6f7574a3d0d1bc9ec11b94aee71f175.bin","encryptedSha256":"f9b70c5dfbe0c0a5e4f3b56fa91fe89ac6f7574a3d0d1bc9ec11b94aee71f175","encryptedBytes":254704,"plainSha256":"9468be1942e05577118d556fda648db94ec9c053b38d646a38989df22199427a","plainBytes":1055062,"encoding":"gzip","mime":"application/json;charset=utf-8"},base=new URL('./',location.href),STORE='lr-instructar-key';
  const status=document.getElementById('status'),progress=document.getElementById('progress');
  const mark=(text,value)=>{status.textContent=text;if(Number.isFinite(value)){progress.max=1;progress.value=value;}else progress.removeAttribute('value');};
  const from64=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));

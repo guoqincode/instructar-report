@@ -17,7 +17,7 @@ html,body{margin:0;height:100%;background:#fafafa;color:#24262b;font:15px/1.7 -a
 <iframe id="report-view" title="InstructAR 研究周报" allow="fullscreen" hidden></iframe><div id="asset-error" hidden></div>
 <script>'use strict';
 (async()=>{
- const DESC={"url":"sealed/38996bf0c4126887e98f17e6465be094af47ed956301be0ed73fa6acad016d84.bin","encryptedSha256":"38996bf0c4126887e98f17e6465be094af47ed956301be0ed73fa6acad016d84","encryptedBytes":16185,"plainSha256":"997af7a95506787be09b37d278a97e173cf72cf297572caec9a2f5dfead7707e","plainBytes":60214,"encoding":"gzip","mime":"application/json;charset=utf-8"},base=new URL('./',location.href),STORE='lr-instructar-key';
+ const DESC={"url":"sealed/41f0a1175c2dd4401d4ec704a4d3f67fdee2f9cbbf52dace85453cedd755e11b.bin","encryptedSha256":"41f0a1175c2dd4401d4ec704a4d3f67fdee2f9cbbf52dace85453cedd755e11b","encryptedBytes":16173,"plainSha256":"991636ca8714c34fe8883f3d5a94e1ac3faf33e0046b8518f6ac563b54bac377","plainBytes":60214,"encoding":"gzip","mime":"application/json;charset=utf-8"},base=new URL('./',location.href),STORE='lr-instructar-key';
  const status=document.getElementById('status'),progress=document.getElementById('progress');
  const mark=(text,value)=>{status.textContent=text;if(Number.isFinite(value)){progress.max=1;progress.value=value;}else progress.removeAttribute('value');};
  const from64=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));
@@ -83,7 +83,7 @@ html,body{margin:0;height:100%;background:#fafafa;color:#24262b;font:15px/1.7 -a
   // The worker keeps the verified document in memory; navigation does not decrypt it again.
   await check.arrayBuffer();
   const frame=document.getElementById('report-view');
-  frame.onload=()=>{document.getElementById('loading').hidden=true;frame.hidden=false;document.title='InstructAR · DOWM World Model Harness 架构与代码指南 (No-Key 版 · 12.11)';window.__reportStartupMilliseconds=performance.now()-started;};
+  frame.onload=()=>{document.getElementById('loading').hidden=true;frame.hidden=false;document.title='InstructAR · DOWM World Model Harness 架构与代码指南 (No-Key 版)';window.__reportStartupMilliseconds=performance.now()-started;};
   frame.src=pageURL('report.html');
  }catch(error){
   document.getElementById('heading').textContent='暂时无法打开';
